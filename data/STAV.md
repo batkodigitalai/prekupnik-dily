@@ -1,14 +1,14 @@
 # Stav sběrače – autodíly
 
-Poslední běh: 29. 12. 2026 09:21 (čas Praha)
+Poslední běh: 29. 12. 2026 17:47 (čas Praha)
 
 | Zdroj | Nalezeno v běhu | Nových | Chyba |
 |---|---|---|---|
-| bazos | 1163 | 52 |  |
-| sbazar | 1178 | 256 |  |
+| bazos | 1166 | 89 |  |
+| sbazar | 1178 | 297 |  |
 | aukro (z PC, naposledy 2026-11-01 12:48 UTC) | 0 | 0 |  |
 | annonce (z PC, naposledy 2026-11-01 12:48 UTC) | 0 | 0 |  |
 
-Celkem v databázi: **55034** inzerátů, z toho s cenou 51092, „koupím“ 11, ukončené aukce s dosaženou cenou 0.
+Celkem v databázi: **55420** inzerátů, z toho s cenou 51473, „koupím“ 11, ukončené aukce s dosaženou cenou 0.
 
 Databáze: `data/inzeraty.sqlite`. Hlášení podhodnocených kusů začne, až bude dost referenčních cen (cíl: 14 dní sběru).
